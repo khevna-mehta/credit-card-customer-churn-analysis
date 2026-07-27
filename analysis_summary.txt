@@ -1,0 +1,23 @@
+CREDIT CARD CUSTOMER CHURN ANALYSIS
+===================================
+
+Dataset
+-------
+Customers: 10,127
+Churned customers: 1,627
+Overall churn rate: 16.1%
+
+Recommended first-pass retention segment
+----------------------------------------
+Definition:
+60 or fewer transactions and at least 3 inactive months
+
+Customers: 1,962
+Churned customers: 858
+Churn rate: 43.7%
+Share of all churners: 52.7%
+
+Output directories
+------------------
+Charts: /content/churn_analysis_outputs/charts
+Tables: /content/churn_analysis_outputs/tables

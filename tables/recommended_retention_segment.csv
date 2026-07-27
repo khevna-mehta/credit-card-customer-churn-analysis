@@ -1,0 +1,2 @@
+segment_definition,customers,churned_customers,churn_rate,share_of_all_churners
+60 or fewer transactions and at least 3 inactive months,1962,858,0.43730886850152906,0.5273509526736324
