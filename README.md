@@ -33,10 +33,10 @@ This mirrors retention analysis I completed at KA Finsec, recreated here with a 
 
 ## Approach
 
-1. **Validate and clean** — load the dataset through KaggleHub, remove the customer identifier and two target-leakage columns, standardise numeric fields, and check missing values and duplicates.
-2. **Segment** — compare churn across engagement, inactivity, service-contact frequency, relationship depth, revolving balance, tenure, and credit limit.
-3. **Prioritise** — assess segments using customer volume, churn risk, churner coverage, and addressability rather than ranking on churn rate alone.
-4. **Recommend and test** — translate the analysis into a retention hypothesis, controlled experiment, metrics, guardrails, and a scale decision.
+1. **Validate and clean:** load the dataset through KaggleHub, remove the customer identifier and two target-leakage columns, standardise numeric fields, and check missing values and duplicates.
+2. **Segment:** compare churn across engagement, inactivity, service-contact frequency, relationship depth, revolving balance, tenure, and credit limit.
+3. **Prioritise:** assess segments using customer volume, churn risk, churner coverage, and addressability rather than ranking on churn rate alone.
+4. **Recommend and test:** translate the analysis into a retention hypothesis, controlled experiment, metrics, guardrails, and a scale decision.
 
 ## Data-quality checks
 
